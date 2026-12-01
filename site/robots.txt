@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /office/
+Disallow: /api/
+Sitemap: https://nowincometaxgranadahills.com/sitemap.xml
